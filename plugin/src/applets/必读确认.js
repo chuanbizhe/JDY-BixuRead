@@ -1,4 +1,4 @@
-var READ_URL = 'https://jdy.dingdanduo.net/bixu-read/index.php';
+var READ_URL = 'https://jdy.dingdanduo.net/read/index.php';
 var CONTENT_WIDGET = '_widget_17860000000001';
 var BUTTON_WIDGET = '_widget_17860000000002';
 var RETURN_WIDGET = '_widget_17860000000003';

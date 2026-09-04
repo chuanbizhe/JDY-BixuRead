@@ -20,10 +20,10 @@
 环境要求：PHP 8.1+、HTTPS 域名。将 `backend/index.php` 上传到站点，例如：
 
 ```text
-https://your-domain.example/bixu-read/index.php
+https://jdy.dingdanduo.net/read/index.php
 ```
 
-然后修改 `plugin/src/applets/必读确认.js` 中的 `READ_URL` 为实际地址，并将 `plugin/` 导入简道云自定义插件。
+然后修改 `plugin/src/applets/必读确认.js` 中的 `READ_URL` 为实际地址，并将 `plugin/` 导入简道云自定义插件。当前示例地址对应历史版本插件云端已有的 `/read/index.php` 页面。
 
 ## 表单字段配置
 
